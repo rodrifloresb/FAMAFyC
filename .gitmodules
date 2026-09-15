@@ -1,0 +1,9 @@
+[submodule "Facultad/3ro/Adc26/AdC2026_g00"]
+	path = Facultad/3ro/Adc26/AdC2026_g00
+	url = ./Facultad/3ro/Adc26/AdC2026_g00
+[submodule "Facultad/3ro/BasesDatos-2026"]
+	path = Facultad/3ro/BasesDatos-2026
+	url = ./Facultad/3ro/BasesDatos-2026
+[submodule "Facultad/3ro/IS/CtrlGol/Docs"]
+	path = Facultad/3ro/IS/CtrlGol/Docs
+	url = ./Facultad/3ro/IS/CtrlGol/Docs
