@@ -1,3 +1,4 @@
+# Análisis y especificación de los requerimientos.
 
 **Input de la fase** : Las ideas abstractas de alguien (cliente).
 **Output de la fase** : Un documento preciso de lo que sera el sistema ***(SRS)***.
@@ -6,7 +7,7 @@
 ## Necesidades del usuario → Requerimientos del sistema.
 El proceso no es lineal, es iterativo y en paralelo.
 
-![[Pasted image 20260914191202.png]]
+![[Pasted image 20260914191202.png|213]]
 
 Estrategia : Descomponer el problema en pequeñas partes.
 Durante el **análisis**  se usan : 
