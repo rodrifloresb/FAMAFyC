@@ -6,5 +6,7 @@
     "margin": "0",
     "downscalePercent": 100
   },
-  "autoPairBrackets": false
+  "autoPairBrackets": false,
+  "spellcheck": false,
+  "tabSize": 2
 }
