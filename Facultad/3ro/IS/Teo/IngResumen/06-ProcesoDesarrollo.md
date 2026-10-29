@@ -1,4 +1,4 @@
-# Proceso de Desarrollo.
+# Modelo del proceso
 
 Que es? Es la especificación de un modelo general, en el cual usualmente se hace uso de un conjunto de etapas.
 
@@ -67,7 +67,7 @@ Que es? Es la especificación de un modelo general, en el cual usualmente se hac
 - **Timeboxing**.
 	- Caracteristicas
 		- Cada iteracion es una "mini-cascada".
-		- Fija la duracion de las iteraciones, divide la iteracion en partes iguales y usa pipelining para ejecutar iteraciones en paralelo.\
+		- Fija la duracion de las iteraciones, divide la iteracion en partes iguales y usa pipelining para ejecutar iteraciones en paralelo.
 	- Fases
 		- Los time boxes tienen la misma duracion y cada uno se divide en etapas fijas.
 		- Cada etapa realiza una tarea bien definida y puede desarrollarse de forma independiente.
