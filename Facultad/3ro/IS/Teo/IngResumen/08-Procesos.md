@@ -15,6 +15,7 @@ El **producto** es el **resultado** de ejecutar un **procesos**. Un proceso adec
 - Tarea: Lo que debe realizar la fase.
 - Verificacion: Inspecciones/controles/revision que se le realiza a la salida de la fase.
 - Criterio de salida: Cuando puede considerarse que la fase fue realizada exitosamente.
+- Cada una de esta fases genera obligatoriamente informacion para la administracion del proceso.               
 
 ### Proceso de Administracion del proyecto
 - *Planeamiento:* Se realiza antes de comenzar el proyecto
@@ -30,7 +31,7 @@ El **producto** es el **resultado** de ejecutar un **procesos**. Un proceso adec
 	- En procesos iterativos se realiza al finalizar cada iteracion.
 
 ### Proceso de inspeccion
-*Obj*: Detectar los defectos en los productos de trabajo.
+**Obj**: Detectar los defectos en los productos de trabajo.
 Mejora tanto la calidad como la productividad.
 
 - **Review**: Proceso estructurado con roles definidos para cada participante *(equipo de revision)*

@@ -1,21 +1,18 @@
 # Codificacion.
 
-Se debe implementar el diseño de la mejor manera posible. Afecta fuertemente al testing y el mantenimiento.
-
-**Obj: Reducir los costos de testing y mantenimiento.**
-Para eso: Codigo facil de leer y comprender. 
+Se debe implementar el **diseño** de la mejor manera posible.
+**Obj**: Reducir los costos de testing y mantenimiento.
+**Sol**: Dado que los programadores pasan significativamente mas tiempo leyendo codigo que escribiendolo, se debe realizar codigo facil de leer y comprender. 
 
 ## Principios y pautas para la programacion
 ### Programacion estructurada
 Principios para conseguir simplificar el flujo de control, facilitando en consecuencia la **compresion de los programas**.
-
-Un programa tiene:
-- Estructura *estatica*: orden de las sentencias en el codigo.
-- Estructura *dinamica*: orden en el cual las sentencias se ejecutan.
+Busca que la **estructura dinámica** (orden de ejecución) sea idéntica a la **estructura estática** (orden del código escrito), garantizando construcciones con **única entrada y única salida**
 
 Para mostrar que un programa es **correcto** debemos mostrar que el **comportamiento** dinamico es el **esperado.**
 
-Obj: Simplificar la estructura de los programas de manera que sea facil razonar sobre ellos. Se logra escribiendo *programas cuya estructura dinamica sea similar a la estatica.*
+**Obj**: Simplificar la estructura de los programas de manera que sea facil razonar sobre ellos.
+**Sol**: Escribir *programas cuya estructura dinamica sea similar a la estatica.*
 
 ### Ocultamiento de la informacion
 En general el software tiene estructuras de datos que **guardan informacion**, pero solo ciertas operaciones **manipulan esta informacion**.
@@ -34,17 +31,22 @@ Comienza cuando la especificacion del diseño de los modulos esta disponible.
 	- Realizar test de unidad
 	- Si hay error, arreglar bug y repetir test.
 - **Codificacion incremental:**
+	- Especificacion del modulo.
 	- Escribir el codigo de la nueva funcionalidad.
 	- Realizar tests para la nueva funcionalidad.
 	- Correr test viejos y nuevos.
-	- Si hay errores, fixear.
+	- Si hay errores, fixear codigo.
 	- Si no cubre toda la especificacion, seguir implementando.
-	 ![[{15C7CEA4-8A49-4AAA-A9F4-7ED4AED9020E} 1.png|317]]
+	 ![[{15C7CEA4-8A49-4AAA-A9F4-7ED4AED9020E} 1.png|547]]
 - **Desarrollo dirigido por test (TDD)**:
+	- Especificacion del modulo.
 	- Primero se escriben los test (*scripts*) y luego se **escribe** el codigo **suficiente** para pasar los test.
+	- Se corren tanto test viejos como los nuevos, si hay errores fixea y sino continua.
+	- Comprueba si el codigo puede mejorarse.
+	- Por ultimo comprueba que se cubran todo el requerimiento.
 	- Se realiza de forma incremental.
 	- La completitud del codigo depende de cuan exhaustivo sean los casos de test.
-		![[{4BEE90C6-BBC7-4CFF-A972-F75CA82875C3}.png|388]]
+		![[{4BEE90C6-BBC7-4CFF-A972-F75CA82875C3}.png|528]]
 - **Programacion de a pares:**
 	- El codigo se escribe en conjunto.
 	- Una persona suele tipear el codigo y la otra revisa activamente.
@@ -52,7 +54,7 @@ Comienza cuando la especificacion del diseño de los modulos esta disponible.
 
 ## Refactorizacion
 Es una tecnica para mejorar el diseño del codigo existente. Simplificandolo y mejorando su comprension.
-Se realiza durante la codificacion con el proposito de mejorar el diseño sin agregar nuevas caracteristicas.
+Se realiza sobre un codigo completamente funcional sin agregar nuevas caracteristicas.
 
 Se busca:
 - Reducir acoplamiento.
@@ -72,7 +74,7 @@ Se busca:
 	- Reemplazar valores de datos por objetos: Si una colección de atributos se transforma en una entidad lógica, separarlos como una clase y definir objetos para accederlos.
 - *Jerarquia de clases.*
 	- Reemplazar condicionales con polimorfismos: Si el comportamiento depende de algún indicador de tipo, no se está explotando el poder de la OO. Reemplazar tal análisis de casos a través de una jerarquía de clases apropiada.
-	- Subir metodos/atributos: Los elementos comunes deben pertenecer a la superclase. Si la funcionalidad o atributo está duplicado en las subclases, pueden subirse a la superclase.
+	- Subir metodos/atributos: Los elementos comunes deben pertenecer a la **superclase**. Si la funcionalidad o atributo está duplicado en las **subclases**, pueden subirse a la superclase.
 ## Verificacion
 Tecnicas:
 - **Inspeccion de codigo.**
@@ -98,3 +100,5 @@ Tecnicas:
 		- Logica de Hoare.
 		- Tecnicas de derivacion.
 	- La escalabilidad es el cuello de botella.
+
+---

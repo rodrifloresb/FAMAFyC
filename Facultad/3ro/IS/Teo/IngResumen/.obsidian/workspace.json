@@ -4,95 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "bf338fd9b2a31ec7",
+        "id": "1df5d01ce258c276",
         "type": "tabs",
         "children": [
           {
-            "id": "862867ee8dd21a62",
+            "id": "07a2f9b5996e4043",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "06-ProcesoDesarrollo.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "06-ProcesoDesarrollo"
-            }
-          },
-          {
-            "id": "20ac6ab09d345557",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "07-Codificacion.md",
+                "file": "04-Diseño.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "07-Codificacion"
-            }
-          },
-          {
-            "id": "0703fef767defe39",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "08-Procesos.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "08-Procesos"
-            }
-          },
-          {
-            "id": "3c3386210dd0b337",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "09-Planeamiento.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "09-Planeamiento"
-            }
-          },
-          {
-            "id": "622bedc5d4730eba",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "10-Testing.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "10-Testing"
-            }
-          },
-          {
-            "id": "ef7f42c7fa7de03b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Temas parcial 2.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Temas parcial 2"
+              "title": "04-Diseño"
             }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "vertical"
@@ -154,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "1dc27736d46349a1",
@@ -261,15 +189,17 @@
       "bases:Crear nueva base": true
     }
   },
-  "active": "622bedc5d4730eba",
+  "active": "07a2f9b5996e4043",
   "lastOpenFiles": [
+    "05-DiseñoDetallado.md",
+    "06-ProcesoDesarrollo.md",
+    "file:C:/Users/Rodrigo/Downloads/README.md",
     "09-Planeamiento.md",
     "08-Procesos.md",
     "07-Codificacion.md",
-    "06-ProcesoDesarrollo.md",
     "10-Testing.md",
-    "{01E47549-A6D3-4C6C-977E-3AC435873497}.png",
     "Temas parcial 2.md",
+    "{01E47549-A6D3-4C6C-977E-3AC435873497}.png",
     "{686D5A22-E40D-41E0-86CA-E4FE43C801F8}.png",
     "{989472CD-9AE5-4689-A4C0-59EA4FE78529}.png",
     "{4BEE90C6-BBC7-4CFF-A972-F75CA82875C3}.png",
@@ -282,7 +212,6 @@
     "Pasted image 20260914191202.png",
     "Sprint 3.md",
     "04-Diseño.md",
-    "05-DiseñoDetallado.md",
     "Untitled.base",
     "Untitled 1.base",
     "Untitled.canvas",

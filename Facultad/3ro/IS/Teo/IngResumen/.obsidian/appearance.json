@@ -1,5 +1,6 @@
 {
   "accentColor": "#558245",
   "theme": "obsidian",
-  "cssTheme": "Omarchy"
+  "cssTheme": "Omarchy",
+  "showRibbon": true
 }

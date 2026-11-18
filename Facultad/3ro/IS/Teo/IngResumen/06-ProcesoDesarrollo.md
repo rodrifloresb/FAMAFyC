@@ -2,7 +2,6 @@
 
 Que es? Es la especificación de un modelo general, en el cual usualmente se hace uso de un conjunto de etapas.
 
-**Modelo del proceso**: Especificación genérica del proceso.
 - **Cascada**:
 	- Características
 		- Una fase comienza solo al finalizar la anterior.
@@ -25,9 +24,10 @@ Que es? Es la especificación de un modelo general, en el cual usualmente se hac
 		- No permite cambios.
 	- Uso
 		- Proyectos donde los requerimientos son bien comprendidos y las decisiones sobre la tecnología son tempranas.
+
 - **Prototipado**:
 	- Características
-		- Al momento de especificar los requerimientos se construye un prototipo que permite comprender mejor los requerimientos y obtener un mejor feedback del cliente.
+		- Al momento de especificar los requerimientos se construye un prototipo que permite obtener un mejor feedback del cliente y asi comprender de mejor manera los requerimientos.
 		- El prototipo solo incluye características que necesitan una mejor comprensión.
 		- El prototipo debe descartarse.
 	- Fases
@@ -45,12 +45,13 @@ Que es? Es la especificación de un modelo general, en el cual usualmente se hac
 	- Uso
 		- Cuando los requerimientos son difíciles de determinar.
 		- Cuando las interfaces con el usuario son muy importantes.
+
 - **Iterativo**.
 	- Características
 		- Desarrollo y entrega del SW incremental.
 		- Facilidad para testear.
 		- Se lo puede ver como una "secuencia de cascadas".
-		- Se crean una **lista de control del proyecto (LCP)** que contiene de forma ordenada las tareas a realizar para la implementacion final.
+		- Se crea una **lista de control del proyecto (LCP)** que contiene de forma ordenada las tareas a realizar para la implementacion final.
 		- El **LCP** guia los pasos de iteracion y lleva las tareas a realizar.
 	- Ventajas
 		- No hay riesgo "todo o nada".
@@ -64,10 +65,13 @@ Que es? Es la especificación de un modelo general, en el cual usualmente se hac
 		- Cuando el tiempo de respuesta es importante.
 		- Cuando no se puede tomar el riesgo de proyectos largos.
 		- Cuando no se conocen todos los requerimientos.
+
+
 - **Timeboxing**.
 	- Caracteristicas
 		- Cada iteracion es una "mini-cascada".
 		- Fija la duracion de las iteraciones, divide la iteracion en partes iguales y usa pipelining para ejecutar iteraciones en paralelo.
+		- **Pipelining**: Ejecucion solapada en paralelo mediante equipos de trabajo dedicados y especializados por cada etapa.
 	- Fases
 		- Los time boxes tienen la misma duracion y cada uno se divide en etapas fijas.
 		- Cada etapa realiza una tarea bien definida y puede desarrollarse de forma independiente.
@@ -81,3 +85,5 @@ Que es? Es la especificación de un modelo general, en el cual usualmente se hac
 		- Adm. del proyecto mucho mas compleja.
 	- Aplicacion
 		- Cuando los tiempos de entrega cortos son muy importantes.
+
+---
